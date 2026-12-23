@@ -216,7 +216,7 @@ export default function HomePage() {
               {/* Social / Contact Links */}
               <div className="mt-6 flex flex-wrap gap-2">
                 <a
-                  href="https://github.com"
+                  href="https://github.com/apetranov"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 rounded-xl border border-zinc-200 bg-white px-3.5 py-2 text-xs font-semibold text-zinc-700 transition hover:border-zinc-300 hover:bg-zinc-50 hover:text-zinc-950"
@@ -225,7 +225,7 @@ export default function HomePage() {
                   GitHub
                 </a>
                 <a
-                  href="https://x.com"
+                  href="https://x.com/Shasho685"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 rounded-xl border border-zinc-200 bg-white px-3.5 py-2 text-xs font-semibold text-zinc-700 transition hover:border-zinc-300 hover:bg-zinc-50 hover:text-zinc-950"
