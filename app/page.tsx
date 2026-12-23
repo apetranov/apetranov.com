@@ -293,8 +293,7 @@ export default function HomePage() {
 
             {/* Footer */}
             <footer className="border-t border-zinc-200/80 pt-6 text-xs text-zinc-400">
-              © {new Date().getFullYear()} apetranov · Built with Next.js &amp;
-              Tailwind CSS
+              © 2026 apetranov · Built with Next.js &amp; Tailwind CSS
             </footer>
           </div>
         </div>
